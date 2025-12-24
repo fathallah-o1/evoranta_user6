@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "728331327434",
+    "project_id": "user-99564",
+    "storage_bucket": "user-99564.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728331327434:android:9b843c491e1d7ac55ca133",
+        "android_client_info": {
+          "package_name": "com.brainware.evoranta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4u6qMbDzaJY46SvugnUkRFzJX99zqVkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728331327434:android:2a7ff0adef22721b5ca133",
+        "android_client_info": {
+          "package_name": "com.example.iforenta_app_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4u6qMbDzaJY46SvugnUkRFzJX99zqVkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
